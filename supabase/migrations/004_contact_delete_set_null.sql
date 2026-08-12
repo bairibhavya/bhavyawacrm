@@ -1,3 +1,4 @@
+y
 -- ============================================================
 -- Allow contact deletion without wiping history.
 --
